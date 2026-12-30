@@ -1,0 +1,18 @@
+[theme]
+base = "light"
+
+# Colours
+primaryColor = "#4F46E5"              # main button, focus, active elements
+backgroundColor = "#EEF2FF"           # page background
+secondaryBackgroundColor = "#FFFFFF"  # input fields, uploader
+textColor = "#1E293B"                 # all main text
+borderColor = "#C7D2FE"               # container and widget borders
+
+# Text size
+baseFontSize = 16                     # body text, in px
+headingFontSizes = ["36px", "26px", "20px"]  # title, header, subheader
+
+# Shape
+baseRadius = "12px"                    # rounded corners
+
+chartCategoricalColors = ["#4F46E5"]  # chart matches the buttons

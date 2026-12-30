@@ -1,0 +1,17 @@
+[project]
+name = "interview-project"
+version = "0.1.0"
+description = "AI interview coach that asks tailored questions and gives feedback on your answers"
+readme = "README.md"
+authors = [
+    { name = "gauravksin"}
+]
+requires-python = ">=3.14"
+dependencies = [
+    "openai>=3.76.1",
+    "pandas>=3.1.2",
+    "pydantic>=2.14.4",
+    "pymupdf>=2.3",
+    "python-dotenv>=1.2.5",
+    "streamlit>=1.69.0",
+]
