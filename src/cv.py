@@ -1,5 +1,7 @@
 import pymupdf
 
+MAX_CV_CHARS = 20_000  # Far longer than a typical CV
+
 
 class PasswordProtectedError(Exception):
     """Raised when a PDF needs a password to open."""

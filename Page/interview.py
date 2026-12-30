@@ -9,14 +9,14 @@ from src.evaluation import evaluate_interview
 @st.dialog('Start again?')
 def confirm_restart() -> None:
     """Ask before discarding the current interview."""
-    st.markdown('Your questions and answers will be deleted.')
+    st.markdown('Your CV text, job details, questions and answers will be deleted.')
     with st.container(horizontal=True):
         keep = st.button('Keep answering')
         discard = st.button('Delete and start again', type='primary')
     if keep:
         st.rerun()
     if discard:
-        del st.session_state['questions']
+        st.session_state.clear()
         st.switch_page('form.py')
 
 
@@ -26,7 +26,9 @@ if 'questions' not in st.session_state:
 details = st.session_state['interview_details']
 
 st.title('Your interview')
-st.caption(f"{details['job_title']} at {details['company']}")
+st.caption(
+    f"{details['job_title']} at {details['company']} | {st.session_state['difficulty']} questions"
+)
 
 questions = st.session_state['questions']
 answers = st.session_state['answers']
@@ -37,7 +39,7 @@ st.progress((index + 1) / len(questions), text=f'Question {index + 1} of {len(qu
 st.subheader(questions[index])
 
 with st.form(key=f'answer_form_{index}'):
-    answer = st.text_area('Your answer', value=answers[index], height=200, key=f'answer_{index}')
+    answer = st.text_area('Your answer', value=answers[index], height=200, max_chars=3_000, key=f'answer_{index}')
     with st.container(horizontal=True, horizontal_alignment='distribute'):
         go_back = st.form_submit_button('Previous', disabled=index == 0)
         go_next = st.form_submit_button('Finish' if is_last else 'Save and next', type='primary')

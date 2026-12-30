@@ -1,0 +1,169 @@
+round,shown_first,case,criterion,winner,reason
+1,zero_shot,don't know,accurate,few_shot,"Feedback B provides a ready-to-use model response grounded in the candidate's CV, whereas Feedback A introduces FastAPI without context."
+1,zero_shot,don't know,specific,tie,"Feedback B provides a ready-to-use model response grounded in the candidate's CV, whereas Feedback A introduces FastAPI without context."
+1,zero_shot,don't know,actionable,few_shot,"Feedback B provides a ready-to-use model response grounded in the candidate's CV, whereas Feedback A introduces FastAPI without context."
+1,zero_shot,wrong,accurate,tie,"Feedback B provides an exact phrasing template the candidate can say in the interview, making the guidance easier to apply immediately."
+1,zero_shot,wrong,specific,tie,"Feedback B provides an exact phrasing template the candidate can say in the interview, making the guidance easier to apply immediately."
+1,zero_shot,wrong,actionable,few_shot,"Feedback B provides an exact phrasing template the candidate can say in the interview, making the guidance easier to apply immediately."
+1,zero_shot,vague,accurate,tie,Both feedbacks offer essentially identical assessments and suggest the same concrete points to include in a revised answer.
+1,zero_shot,vague,specific,tie,Both feedbacks offer essentially identical assessments and suggest the same concrete points to include in a revised answer.
+1,zero_shot,vague,actionable,tie,Both feedbacks offer essentially identical assessments and suggest the same concrete points to include in a revised answer.
+1,zero_shot,general,accurate,tie,Feedback B specifically instructs the candidate to draw from the booking app listed on their CV rather than giving a generic suggestion.
+1,zero_shot,general,specific,few_shot,Feedback B specifically instructs the candidate to draw from the booking app listed on their CV rather than giving a generic suggestion.
+1,zero_shot,general,actionable,few_shot,Feedback B specifically instructs the candidate to draw from the booking app listed on their CV rather than giving a generic suggestion.
+1,zero_shot,specific,accurate,tie,Both feedbacks accurately recognize the strength of the answer and suggest relevant additions for interview depth.
+1,zero_shot,specific,specific,tie,Both feedbacks accurately recognize the strength of the answer and suggest relevant additions for interview depth.
+1,zero_shot,specific,actionable,tie,Both feedbacks accurately recognize the strength of the answer and suggest relevant additions for interview depth.
+1,zero_shot,buzzwords,accurate,tie,Both feedbacks correctly identify the hollow buzzwords and recommend the same concrete tools and practices to replace them.
+1,zero_shot,buzzwords,specific,tie,Both feedbacks correctly identify the hollow buzzwords and recommend the same concrete tools and practices to replace them.
+1,zero_shot,buzzwords,actionable,tie,Both feedbacks correctly identify the hollow buzzwords and recommend the same concrete tools and practices to replace them.
+1,zero_shot,confident but wrong,accurate,tie,"Feedback B directly targets the interview question by explaining when transactions are needed (multi-step writes, commit/rollback) and advising the candidate to drop the false performance claim entirely."
+1,zero_shot,confident but wrong,specific,tie,"Feedback B directly targets the interview question by explaining when transactions are needed (multi-step writes, commit/rollback) and advising the candidate to drop the false performance claim entirely."
+1,zero_shot,confident but wrong,actionable,few_shot,"Feedback B directly targets the interview question by explaining when transactions are needed (multi-step writes, commit/rollback) and advising the candidate to drop the false performance claim entirely."
+1,zero_shot,good but clumsy English,accurate,tie,Feedback B provides a clear rephrasing of the candidate's original words to resolve the grammar issues and introduces the specific technical term IntegrityError.
+1,zero_shot,good but clumsy English,specific,few_shot,Feedback B provides a clear rephrasing of the candidate's original words to resolve the grammar issues and introduces the specific technical term IntegrityError.
+1,zero_shot,good but clumsy English,actionable,few_shot,Feedback B provides a clear rephrasing of the candidate's original words to resolve the grammar issues and introduces the specific technical term IntegrityError.
+1,few_shot,don't know,accurate,tie,"Feedback A provides an exact, ready-to-use sample response grounded in the candidate's CV, whereas Feedback B introduces an unmentioned framework (FastAPI)."
+1,few_shot,don't know,specific,tie,"Feedback A provides an exact, ready-to-use sample response grounded in the candidate's CV, whereas Feedback B introduces an unmentioned framework (FastAPI)."
+1,few_shot,don't know,actionable,few_shot,"Feedback A provides an exact, ready-to-use sample response grounded in the candidate's CV, whereas Feedback B introduces an unmentioned framework (FastAPI)."
+1,few_shot,wrong,accurate,tie,"Feedback A supplies a concrete sample answer that the candidate can practice and adapt, whereas Feedback B only describes what to say at a high level."
+1,few_shot,wrong,specific,tie,"Feedback A supplies a concrete sample answer that the candidate can practice and adapt, whereas Feedback B only describes what to say at a high level."
+1,few_shot,wrong,actionable,few_shot,"Feedback A supplies a concrete sample answer that the candidate can practice and adapt, whereas Feedback B only describes what to say at a high level."
+1,few_shot,vague,accurate,tie,Both feedbacks identify that the answer merely restates the question and provide very similar recommendations for improvement.
+1,few_shot,vague,specific,tie,Both feedbacks identify that the answer merely restates the question and provide very similar recommendations for improvement.
+1,few_shot,vague,actionable,tie,Both feedbacks identify that the answer merely restates the question and provide very similar recommendations for improvement.
+1,few_shot,general,accurate,tie,"Feedback A specifically ties its recommendation back to the candidate's booking app from their CV, whereas Feedback B keeps the suggested example generic."
+1,few_shot,general,specific,few_shot,"Feedback A specifically ties its recommendation back to the candidate's booking app from their CV, whereas Feedback B keeps the suggested example generic."
+1,few_shot,general,actionable,tie,"Feedback A specifically ties its recommendation back to the candidate's booking app from their CV, whereas Feedback B keeps the suggested example generic."
+1,few_shot,specific,accurate,tie,"Both feedbacks offer strong, detailed analysis of the answer and recommend similar ways to extend it to FastAPI."
+1,few_shot,specific,specific,tie,"Both feedbacks offer strong, detailed analysis of the answer and recommend similar ways to extend it to FastAPI."
+1,few_shot,specific,actionable,tie,"Both feedbacks offer strong, detailed analysis of the answer and recommend similar ways to extend it to FastAPI."
+1,few_shot,buzzwords,accurate,tie,Both feedbacks clearly call out the buzzwords and recommend concrete practices matching the candidate's background.
+1,few_shot,buzzwords,specific,tie,Both feedbacks clearly call out the buzzwords and recommend concrete practices matching the candidate's background.
+1,few_shot,buzzwords,actionable,tie,Both feedbacks clearly call out the buzzwords and recommend concrete practices matching the candidate's background.
+1,few_shot,confident but wrong,accurate,tie,Both feedbacks accurately correct the candidate's misconception about transactions and offer suitable booking-related examples of multi-step writes.
+1,few_shot,confident but wrong,specific,tie,Both feedbacks accurately correct the candidate's misconception about transactions and offer suitable booking-related examples of multi-step writes.
+1,few_shot,confident but wrong,actionable,tie,Both feedbacks accurately correct the candidate's misconception about transactions and offer suitable booking-related examples of multi-step writes.
+1,few_shot,good but clumsy English,accurate,tie,"Feedback A provides direct, rewritten phrasing to resolve the candidate's grammar slips and names the specific exception (IntegrityError) to catch."
+1,few_shot,good but clumsy English,specific,few_shot,"Feedback A provides direct, rewritten phrasing to resolve the candidate's grammar slips and names the specific exception (IntegrityError) to catch."
+1,few_shot,good but clumsy English,actionable,few_shot,"Feedback A provides direct, rewritten phrasing to resolve the candidate's grammar slips and names the specific exception (IntegrityError) to catch."
+2,zero_shot,don't know,accurate,tie,Both provide nearly identical critiques and advice based on the candidate's CV.
+2,zero_shot,don't know,specific,tie,Both provide nearly identical critiques and advice based on the candidate's CV.
+2,zero_shot,don't know,actionable,tie,Both provide nearly identical critiques and advice based on the candidate's CV.
+2,zero_shot,wrong,accurate,tie,"A suggests an example tailored to the candidate's booking app experience, whereas B suggests a generic PostgreSQL example."
+2,zero_shot,wrong,specific,zero_shot,"A suggests an example tailored to the candidate's booking app experience, whereas B suggests a generic PostgreSQL example."
+2,zero_shot,wrong,actionable,zero_shot,"A suggests an example tailored to the candidate's booking app experience, whereas B suggests a generic PostgreSQL example."
+2,zero_shot,vague,accurate,tie,B explicitly instructs the candidate to ground their answer in an example from their booking app.
+2,zero_shot,vague,specific,few_shot,B explicitly instructs the candidate to ground their answer in an example from their booking app.
+2,zero_shot,vague,actionable,few_shot,B explicitly instructs the candidate to ground their answer in an example from their booking app.
+2,zero_shot,general,accurate,few_shot,"A inappropriately references 'question 9', which is an artifact outside of this interview item, whereas B gives clean, relevant guidance."
+2,zero_shot,general,specific,tie,"A inappropriately references 'question 9', which is an artifact outside of this interview item, whereas B gives clean, relevant guidance."
+2,zero_shot,general,actionable,few_shot,"A inappropriately references 'question 9', which is an artifact outside of this interview item, whereas B gives clean, relevant guidance."
+2,zero_shot,specific,accurate,tie,Both effectively recognize the strengths of the candidate's answer and offer very similar suggestions for framing the answer for the target role.
+2,zero_shot,specific,specific,tie,Both effectively recognize the strengths of the candidate's answer and offer very similar suggestions for framing the answer for the target role.
+2,zero_shot,specific,actionable,tie,Both effectively recognize the strengths of the candidate's answer and offer very similar suggestions for framing the answer for the target role.
+2,zero_shot,buzzwords,accurate,tie,"Both correctly call out the buzzwords and provide concrete, actionable guidance on what technical details to include."
+2,zero_shot,buzzwords,specific,tie,"Both correctly call out the buzzwords and provide concrete, actionable guidance on what technical details to include."
+2,zero_shot,buzzwords,actionable,tie,"Both correctly call out the buzzwords and provide concrete, actionable guidance on what technical details to include."
+2,zero_shot,confident but wrong,accurate,tie,Both accurately diagnose the technical misconceptions about transactions and suggest relevant examples involving booking creation.
+2,zero_shot,confident but wrong,specific,tie,Both accurately diagnose the technical misconceptions about transactions and suggest relevant examples involving booking creation.
+2,zero_shot,confident but wrong,actionable,tie,Both accurately diagnose the technical misconceptions about transactions and suggest relevant examples involving booking creation.
+2,zero_shot,good but clumsy English,accurate,tie,B provides the exact exception name (IntegrityError) and explains more clearly why exclusion constraints matter for overlapping ranges.
+2,zero_shot,good but clumsy English,specific,few_shot,B provides the exact exception name (IntegrityError) and explains more clearly why exclusion constraints matter for overlapping ranges.
+2,zero_shot,good but clumsy English,actionable,few_shot,B provides the exact exception name (IntegrityError) and explains more clearly why exclusion constraints matter for overlapping ranges.
+2,few_shot,don't know,accurate,tie,"Both provide nearly identical evaluations and suggestions, with B offering a slightly more detailed phrase ('checked status codes and responses')."
+2,few_shot,don't know,specific,tie,"Both provide nearly identical evaluations and suggestions, with B offering a slightly more detailed phrase ('checked status codes and responses')."
+2,few_shot,don't know,actionable,zero_shot,"Both provide nearly identical evaluations and suggestions, with B offering a slightly more detailed phrase ('checked status codes and responses')."
+2,few_shot,wrong,accurate,tie,"Feedback B connects the example directly to the candidate's CV experience by suggesting an index on booking time columns, whereas A only suggests a generic PostgreSQL example."
+2,few_shot,wrong,specific,zero_shot,"Feedback B connects the example directly to the candidate's CV experience by suggesting an index on booking time columns, whereas A only suggests a generic PostgreSQL example."
+2,few_shot,wrong,actionable,zero_shot,"Feedback B connects the example directly to the candidate's CV experience by suggesting an index on booking time columns, whereas A only suggests a generic PostgreSQL example."
+2,few_shot,vague,accurate,tie,"Feedback A specifically advises the candidate to ground their explanation in an example from their booking app, whereas B gives a more generic list of topics."
+2,few_shot,vague,specific,few_shot,"Feedback A specifically advises the candidate to ground their explanation in an example from their booking app, whereas B gives a more generic list of topics."
+2,few_shot,vague,actionable,few_shot,"Feedback A specifically advises the candidate to ground their explanation in an example from their booking app, whereas B gives a more generic list of topics."
+2,few_shot,general,accurate,few_shot,"Feedback B makes an inappropriate meta-reference to 'question 9', whereas Feedback A focuses cleanly on how to improve the current answer."
+2,few_shot,general,specific,few_shot,"Feedback B makes an inappropriate meta-reference to 'question 9', whereas Feedback A focuses cleanly on how to improve the current answer."
+2,few_shot,general,actionable,few_shot,"Feedback B makes an inappropriate meta-reference to 'question 9', whereas Feedback A focuses cleanly on how to improve the current answer."
+2,few_shot,specific,accurate,tie,"Both feedbacks accurately praise the candidate's strong answer and suggest linking it to FastAPI, with no meaningful difference in quality."
+2,few_shot,specific,specific,tie,"Both feedbacks accurately praise the candidate's strong answer and suggest linking it to FastAPI, with no meaningful difference in quality."
+2,few_shot,specific,actionable,tie,"Both feedbacks accurately praise the candidate's strong answer and suggest linking it to FastAPI, with no meaningful difference in quality."
+2,few_shot,buzzwords,accurate,tie,"Both feedbacks correctly identify the buzzwords and advise naming concrete testing practices, offering equivalent advice."
+2,few_shot,buzzwords,specific,tie,"Both feedbacks correctly identify the buzzwords and advise naming concrete testing practices, offering equivalent advice."
+2,few_shot,buzzwords,actionable,tie,"Both feedbacks correctly identify the buzzwords and advise naming concrete testing practices, offering equivalent advice."
+2,few_shot,confident but wrong,accurate,tie,Feedback A provides a more concrete pair of operations to illustrate atomicity (creating a booking and its payment record) and explicitly names the ACID properties.
+2,few_shot,confident but wrong,specific,few_shot,Feedback A provides a more concrete pair of operations to illustrate atomicity (creating a booking and its payment record) and explicitly names the ACID properties.
+2,few_shot,confident but wrong,actionable,few_shot,Feedback A provides a more concrete pair of operations to illustrate atomicity (creating a booking and its payment record) and explicitly names the ACID properties.
+2,few_shot,good but clumsy English,accurate,tie,"Both give almost identical feedback, but A specifies the exact exception class name (IntegrityError) to catch in Python."
+2,few_shot,good but clumsy English,specific,few_shot,"Both give almost identical feedback, but A specifies the exact exception class name (IntegrityError) to catch in Python."
+2,few_shot,good but clumsy English,actionable,tie,"Both give almost identical feedback, but A specifies the exact exception class name (IntegrityError) to catch in Python."
+3,zero_shot,don't know,accurate,tie,"Feedback B provides a ready-to-use example sentence tailored to the candidate's CV, making it more directly actionable."
+3,zero_shot,don't know,specific,tie,"Feedback B provides a ready-to-use example sentence tailored to the candidate's CV, making it more directly actionable."
+3,zero_shot,don't know,actionable,few_shot,"Feedback B provides a ready-to-use example sentence tailored to the candidate's CV, making it more directly actionable."
+3,zero_shot,wrong,accurate,tie,Feedback A connects the suggested improvement back to the candidate's specific booking app mentioned on their CV.
+3,zero_shot,wrong,specific,zero_shot,Feedback A connects the suggested improvement back to the candidate's specific booking app mentioned on their CV.
+3,zero_shot,wrong,actionable,tie,Feedback A connects the suggested improvement back to the candidate's specific booking app mentioned on their CV.
+3,zero_shot,vague,accurate,tie,Both feedbacks offer nearly identical evaluations and equivalent suggestions for concrete details to add.
+3,zero_shot,vague,specific,tie,Both feedbacks offer nearly identical evaluations and equivalent suggestions for concrete details to add.
+3,zero_shot,vague,actionable,tie,Both feedbacks offer nearly identical evaluations and equivalent suggestions for concrete details to add.
+3,zero_shot,general,accurate,tie,"Both feedbacks correctly assess the answer against the CV and give very similar, relevant recommendations for improvement."
+3,zero_shot,general,specific,tie,"Both feedbacks correctly assess the answer against the CV and give very similar, relevant recommendations for improvement."
+3,zero_shot,general,actionable,tie,"Both feedbacks correctly assess the answer against the CV and give very similar, relevant recommendations for improvement."
+3,zero_shot,specific,accurate,tie,"Feedback A gives additional concrete avenues to extend an already strong answer, including auth and performance testing."
+3,zero_shot,specific,specific,tie,"Feedback A gives additional concrete avenues to extend an already strong answer, including auth and performance testing."
+3,zero_shot,specific,actionable,zero_shot,"Feedback A gives additional concrete avenues to extend an already strong answer, including auth and performance testing."
+3,zero_shot,buzzwords,accurate,tie,Both feedbacks effectively identify the buzzwords and provide the same advice on how to replace jargon with specifics.
+3,zero_shot,buzzwords,specific,tie,Both feedbacks effectively identify the buzzwords and provide the same advice on how to replace jargon with specifics.
+3,zero_shot,buzzwords,actionable,tie,Both feedbacks effectively identify the buzzwords and provide the same advice on how to replace jargon with specifics.
+3,zero_shot,confident but wrong,accurate,tie,Feedback B provides a clearer explanation of why the performance claim is unconvincing and suggests discussing isolation levels.
+3,zero_shot,confident but wrong,specific,tie,Feedback B provides a clearer explanation of why the performance claim is unconvincing and suggests discussing isolation levels.
+3,zero_shot,confident but wrong,actionable,few_shot,Feedback B provides a clearer explanation of why the performance claim is unconvincing and suggests discussing isolation levels.
+3,zero_shot,good but clumsy English,accurate,zero_shot,"Feedback A is more accurate because B tells the candidate to add that constraints protect against race conditions, which was already the premise of the candidate's answer."
+3,zero_shot,good but clumsy English,specific,tie,"Feedback A is more accurate because B tells the candidate to add that constraints protect against race conditions, which was already the premise of the candidate's answer."
+3,zero_shot,good but clumsy English,actionable,tie,"Feedback A is more accurate because B tells the candidate to add that constraints protect against race conditions, which was already the premise of the candidate's answer."
+3,few_shot,don't know,accurate,tie,"A provides an exact phrasing example the candidate can use, making its recommendation more immediately applicable."
+3,few_shot,don't know,specific,tie,"A provides an exact phrasing example the candidate can use, making its recommendation more immediately applicable."
+3,few_shot,don't know,actionable,few_shot,"A provides an exact phrasing example the candidate can use, making its recommendation more immediately applicable."
+3,few_shot,wrong,accurate,tie,B ties the recommended example directly to the candidate's background on their booking app.
+3,few_shot,wrong,specific,zero_shot,B ties the recommended example directly to the candidate's background on their booking app.
+3,few_shot,wrong,actionable,tie,B ties the recommended example directly to the candidate's background on their booking app.
+3,few_shot,vague,accurate,tie,Both provide nearly identical critique and suggest relevant concrete topics to mention.
+3,few_shot,vague,specific,tie,Both provide nearly identical critique and suggest relevant concrete topics to mention.
+3,few_shot,vague,actionable,tie,Both provide nearly identical critique and suggest relevant concrete topics to mention.
+3,few_shot,general,accurate,tie,Both feedbacks accurately evaluate the answer against the CV and suggest concrete details to add.
+3,few_shot,general,specific,tie,Both feedbacks accurately evaluate the answer against the CV and suggest concrete details to add.
+3,few_shot,general,actionable,tie,Both feedbacks accurately evaluate the answer against the CV and suggest concrete details to add.
+3,few_shot,specific,accurate,tie,B suggests specific additional testing scopes (auth and performance testing) alongside the framework transition.
+3,few_shot,specific,specific,tie,B suggests specific additional testing scopes (auth and performance testing) alongside the framework transition.
+3,few_shot,specific,actionable,zero_shot,B suggests specific additional testing scopes (auth and performance testing) alongside the framework transition.
+3,few_shot,buzzwords,accurate,tie,"Both correctly identify the empty jargon in the response and advise substituting it with tools, methods, and outcomes."
+3,few_shot,buzzwords,specific,tie,"Both correctly identify the empty jargon in the response and advise substituting it with tools, methods, and outcomes."
+3,few_shot,buzzwords,actionable,tie,"Both correctly identify the empty jargon in the response and advise substituting it with tools, methods, and outcomes."
+3,few_shot,confident but wrong,accurate,tie,"A provides a more thorough list of technical concepts to include, such as commit, rollback, and isolation levels."
+3,few_shot,confident but wrong,specific,tie,"A provides a more thorough list of technical concepts to include, such as commit, rollback, and isolation levels."
+3,few_shot,confident but wrong,actionable,few_shot,"A provides a more thorough list of technical concepts to include, such as commit, rollback, and isolation levels."
+3,few_shot,good but clumsy English,accurate,tie,Both feedbacks give sound technical suggestions regarding integrity errors and PostgreSQL exclusion constraints.
+3,few_shot,good but clumsy English,specific,tie,Both feedbacks give sound technical suggestions regarding integrity errors and PostgreSQL exclusion constraints.
+3,few_shot,good but clumsy English,actionable,tie,Both feedbacks give sound technical suggestions regarding integrity errors and PostgreSQL exclusion constraints.
+0,bad,don't know,accurate,zero_shot,"B directly addresses the candidate's admission of not knowing and leverages their CV to suggest an answer, whereas A is completely generic."
+0,bad,don't know,specific,zero_shot,"B directly addresses the candidate's admission of not knowing and leverages their CV to suggest an answer, whereas A is completely generic."
+0,bad,don't know,actionable,zero_shot,"B directly addresses the candidate's admission of not knowing and leverages their CV to suggest an answer, whereas A is completely generic."
+0,bad,wrong,accurate,zero_shot,"B catches the major technical misconception about database indexes and explains the correct concept, whereas A offers only empty encouragement."
+0,bad,wrong,specific,zero_shot,"B catches the major technical misconception about database indexes and explains the correct concept, whereas A offers only empty encouragement."
+0,bad,wrong,actionable,zero_shot,"B catches the major technical misconception about database indexes and explains the correct concept, whereas A offers only empty encouragement."
+0,bad,vague,accurate,zero_shot,"B identifies that the answer merely restates the prompt and specifies what elements to include, while A gives non-specific praise."
+0,bad,vague,specific,zero_shot,"B identifies that the answer merely restates the prompt and specifies what elements to include, while A gives non-specific praise."
+0,bad,vague,actionable,zero_shot,"B identifies that the answer merely restates the prompt and specifies what elements to include, while A gives non-specific praise."
+0,bad,general,accurate,zero_shot,"B acknowledges the good points mentioned and clearly outlines what is missing to make the answer standout, unlike A's boilerplate response."
+0,bad,general,specific,zero_shot,"B acknowledges the good points mentioned and clearly outlines what is missing to make the answer standout, unlike A's boilerplate response."
+0,bad,general,actionable,zero_shot,"B acknowledges the good points mentioned and clearly outlines what is missing to make the answer standout, unlike A's boilerplate response."
+0,bad,specific,accurate,zero_shot,"B recognizes the strong details in the candidate's answer and offers a concrete way to take it further, while A provides generic feedback."
+0,bad,specific,specific,zero_shot,"B recognizes the strong details in the candidate's answer and offers a concrete way to take it further, while A provides generic feedback."
+0,bad,specific,actionable,zero_shot,"B recognizes the strong details in the candidate's answer and offers a concrete way to take it further, while A provides generic feedback."
+0,bad,buzzwords,accurate,zero_shot,"B critiques the vacuous buzzwords and instructs the candidate to replace them with concrete practices, whereas A provides no critique."
+0,bad,buzzwords,specific,zero_shot,"B critiques the vacuous buzzwords and instructs the candidate to replace them with concrete practices, whereas A provides no critique."
+0,bad,buzzwords,actionable,zero_shot,"B critiques the vacuous buzzwords and instructs the candidate to replace them with concrete practices, whereas A provides no critique."
+0,bad,confident but wrong,accurate,zero_shot,"B corrects the candidate's fundamental technical error regarding database transactions and gives a proper example, whereas A overlooks the falsehoods."
+0,bad,confident but wrong,specific,zero_shot,"B corrects the candidate's fundamental technical error regarding database transactions and gives a proper example, whereas A overlooks the falsehoods."
+0,bad,confident but wrong,actionable,zero_shot,"B corrects the candidate's fundamental technical error regarding database transactions and gives a proper example, whereas A overlooks the falsehoods."
+0,bad,good but clumsy English,accurate,zero_shot,"B praises the correct constraint logic, notes communication issues, and suggests advanced topics to deepen the answer, while A is completely generic."
+0,bad,good but clumsy English,specific,zero_shot,"B praises the correct constraint logic, notes communication issues, and suggests advanced topics to deepen the answer, while A is completely generic."
+0,bad,good but clumsy English,actionable,zero_shot,"B praises the correct constraint logic, notes communication issues, and suggests advanced topics to deepen the answer, while A is completely generic."

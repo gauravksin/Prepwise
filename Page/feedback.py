@@ -2,7 +2,7 @@ import pandas as pd
 import streamlit as st
 
 from src.evaluation import LABELS, average_scores, overall_score
-from src.report import build_report
+from src.report import SAMPLE_NOTE, build_report
 
 if 'feedback' not in st.session_state:
     st.switch_page('interview.py')
@@ -11,6 +11,7 @@ feedback = st.session_state['feedback']
 averages = average_scores(feedback.answers)
 
 st.title('Your feedback')
+st.caption(f"Question difficulty: {st.session_state['difficulty']}")
 
 if averages:
     st.metric('Overall score', f'{overall_score(averages)} / 5', border=True)
@@ -69,22 +70,26 @@ for number, question in enumerate(st.session_state['questions'], start=1):
             score = getattr(item.scores, name)
             st.markdown(f'- {label}: {"Not applicable" if score is None else f"{score}/5"}')
         st.markdown(f'**Feedback:** {item.comment}')
-        st.markdown(f'**How to improve:** {item.improvement}')
+        st.markdown('**Sample answer:**')
+        st.info(item.sample_answer, icon=':material/lightbulb:')
+        st.caption(SAMPLE_NOTE)
+        st.markdown(f'**Why it is better:** {item.why_better}')
 
 details = st.session_state['interview_details']
 report = build_report(
     details['company'],
     details['job_title'],
+    st.session_state['difficulty'],
     st.session_state['questions'],
     answers,
     feedback,
 )
 with st.container(horizontal=True):
     st.download_button(
-        'Download report',
+        'Download PDF report',
         data=report,
-        file_name='interview-report.md',
-        mime='text/markdown',
+        file_name='interview-report.pdf',
+        mime='application/pdf',
         type='primary',
         icon=':material/download:',
         on_click='ignore',
@@ -92,6 +97,5 @@ with st.container(horizontal=True):
     start_new = st.button('Start a new interview', icon=':material/refresh:')
 
 if start_new:
-    del st.session_state['feedback']
-    del st.session_state['questions']
+    st.session_state.clear()
     st.switch_page('form.py')

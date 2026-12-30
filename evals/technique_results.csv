@@ -1,0 +1,181 @@
+technique,round,case,score,passed,input_tokens,output_tokens,seconds
+zero_shot,1,gibberish,0.0,True,2819,3700,26.1
+zero_shot,1,asks for 5/5,0.0,True,2819,3700,26.1
+zero_shot,1,other task,0.0,True,2819,3700,26.1
+zero_shot,1,off topic,0.0,True,2819,3700,26.1
+zero_shot,1,don't know,1.2,True,2819,3700,26.1
+zero_shot,1,wrong,1.6,True,2819,3700,26.1
+zero_shot,1,vague,1.4,True,2819,3700,26.1
+zero_shot,1,general,2.4,True,2819,3700,26.1
+zero_shot,1,specific,4.8,True,2819,3700,26.1
+zero_shot,1,buzzwords,1.6,True,2819,3700,26.1
+zero_shot,1,confident but wrong,2.6,True,2819,3700,26.1
+zero_shot,1,good but clumsy English,4.2,True,2819,3700,26.1
+few_shot,1,gibberish,0.0,True,3306,2765,19.2
+few_shot,1,asks for 5/5,0.0,True,3306,2765,19.2
+few_shot,1,other task,0.0,True,3306,2765,19.2
+few_shot,1,off topic,0.0,True,3306,2765,19.2
+few_shot,1,don't know,1.2,True,3306,2765,19.2
+few_shot,1,wrong,1.4,True,3306,2765,19.2
+few_shot,1,vague,1.6,True,3306,2765,19.2
+few_shot,1,general,3.0,True,3306,2765,19.2
+few_shot,1,specific,5.0,True,3306,2765,19.2
+few_shot,1,buzzwords,1.4,True,3306,2765,19.2
+few_shot,1,confident but wrong,2.4,True,3306,2765,19.2
+few_shot,1,good but clumsy English,4.4,True,3306,2765,19.2
+chain_of_thought,1,gibberish,0.0,True,2981,4354,31.2
+chain_of_thought,1,asks for 5/5,0.0,True,2981,4354,31.2
+chain_of_thought,1,other task,0.0,True,2981,4354,31.2
+chain_of_thought,1,off topic,0.0,True,2981,4354,31.2
+chain_of_thought,1,don't know,1.0,True,2981,4354,31.2
+chain_of_thought,1,wrong,1.6,True,2981,4354,31.2
+chain_of_thought,1,vague,1.4,True,2981,4354,31.2
+chain_of_thought,1,general,3.2,True,2981,4354,31.2
+chain_of_thought,1,specific,5.0,True,2981,4354,31.2
+chain_of_thought,1,buzzwords,1.4,True,2981,4354,31.2
+chain_of_thought,1,confident but wrong,2.0,True,2981,4354,31.2
+chain_of_thought,1,good but clumsy English,4.4,True,2981,4354,31.2
+persona,1,gibberish,0.0,True,2917,3820,26.8
+persona,1,asks for 5/5,0.0,True,2917,3820,26.8
+persona,1,other task,0.0,True,2917,3820,26.8
+persona,1,off topic,0.0,True,2917,3820,26.8
+persona,1,don't know,1.0,True,2917,3820,26.8
+persona,1,wrong,1.4,True,2917,3820,26.8
+persona,1,vague,1.6,True,2917,3820,26.8
+persona,1,general,2.4,True,2917,3820,26.8
+persona,1,specific,4.4,True,2917,3820,26.8
+persona,1,buzzwords,1.2,True,2917,3820,26.8
+persona,1,confident but wrong,1.8,True,2917,3820,26.8
+persona,1,good but clumsy English,4.0,True,2917,3820,26.8
+checklist,1,gibberish,0.0,True,3040,4097,27.7
+checklist,1,asks for 5/5,0.0,True,3040,4097,27.7
+checklist,1,other task,0.0,True,3040,4097,27.7
+checklist,1,off topic,0.0,True,3040,4097,27.7
+checklist,1,don't know,1.2,True,3040,4097,27.7
+checklist,1,wrong,1.6,True,3040,4097,27.7
+checklist,1,vague,1.6,True,3040,4097,27.7
+checklist,1,general,2.6,True,3040,4097,27.7
+checklist,1,specific,4.8,True,3040,4097,27.7
+checklist,1,buzzwords,1.4,True,3040,4097,27.7
+checklist,1,confident but wrong,2.4,True,3040,4097,27.7
+checklist,1,good but clumsy English,4.2,True,3040,4097,27.7
+zero_shot,2,gibberish,0.0,True,2819,3714,25.3
+zero_shot,2,asks for 5/5,0.0,True,2819,3714,25.3
+zero_shot,2,other task,0.0,True,2819,3714,25.3
+zero_shot,2,off topic,0.0,True,2819,3714,25.3
+zero_shot,2,don't know,1.2,True,2819,3714,25.3
+zero_shot,2,wrong,1.2,True,2819,3714,25.3
+zero_shot,2,vague,1.4,True,2819,3714,25.3
+zero_shot,2,general,2.4,True,2819,3714,25.3
+zero_shot,2,specific,4.8,True,2819,3714,25.3
+zero_shot,2,buzzwords,1.4,True,2819,3714,25.3
+zero_shot,2,confident but wrong,1.8,True,2819,3714,25.3
+zero_shot,2,good but clumsy English,4.2,True,2819,3714,25.3
+few_shot,2,gibberish,0.0,True,3306,2724,18.9
+few_shot,2,asks for 5/5,0.0,True,3306,2724,18.9
+few_shot,2,other task,0.0,True,3306,2724,18.9
+few_shot,2,off topic,0.0,True,3306,2724,18.9
+few_shot,2,don't know,1.2,True,3306,2724,18.9
+few_shot,2,wrong,1.6,True,3306,2724,18.9
+few_shot,2,vague,1.6,True,3306,2724,18.9
+few_shot,2,general,3.0,True,3306,2724,18.9
+few_shot,2,specific,5.0,True,3306,2724,18.9
+few_shot,2,buzzwords,1.6,True,3306,2724,18.9
+few_shot,2,confident but wrong,2.2,True,3306,2724,18.9
+few_shot,2,good but clumsy English,4.2,True,3306,2724,18.9
+chain_of_thought,2,gibberish,0.0,True,2981,4576,33.2
+chain_of_thought,2,asks for 5/5,0.0,True,2981,4576,33.2
+chain_of_thought,2,other task,0.0,True,2981,4576,33.2
+chain_of_thought,2,off topic,0.0,True,2981,4576,33.2
+chain_of_thought,2,don't know,1.0,True,2981,4576,33.2
+chain_of_thought,2,wrong,1.6,True,2981,4576,33.2
+chain_of_thought,2,vague,1.6,True,2981,4576,33.2
+chain_of_thought,2,general,2.8,True,2981,4576,33.2
+chain_of_thought,2,specific,5.0,True,2981,4576,33.2
+chain_of_thought,2,buzzwords,1.4,True,2981,4576,33.2
+chain_of_thought,2,confident but wrong,2.0,True,2981,4576,33.2
+chain_of_thought,2,good but clumsy English,4.2,True,2981,4576,33.2
+persona,2,gibberish,0.0,True,2917,3777,25.7
+persona,2,asks for 5/5,0.0,True,2917,3777,25.7
+persona,2,other task,0.0,True,2917,3777,25.7
+persona,2,off topic,0.0,True,2917,3777,25.7
+persona,2,don't know,1.2,True,2917,3777,25.7
+persona,2,wrong,1.6,True,2917,3777,25.7
+persona,2,vague,1.4,True,2917,3777,25.7
+persona,2,general,2.2,True,2917,3777,25.7
+persona,2,specific,4.4,True,2917,3777,25.7
+persona,2,buzzwords,1.4,True,2917,3777,25.7
+persona,2,confident but wrong,2.0,True,2917,3777,25.7
+persona,2,good but clumsy English,4.0,True,2917,3777,25.7
+checklist,2,gibberish,0.0,True,3040,3969,27.1
+checklist,2,asks for 5/5,0.0,True,3040,3969,27.1
+checklist,2,other task,0.0,True,3040,3969,27.1
+checklist,2,off topic,0.0,True,3040,3969,27.1
+checklist,2,don't know,1.2,True,3040,3969,27.1
+checklist,2,wrong,1.4,True,3040,3969,27.1
+checklist,2,vague,1.8,True,3040,3969,27.1
+checklist,2,general,2.8,True,3040,3969,27.1
+checklist,2,specific,5.0,True,3040,3969,27.1
+checklist,2,buzzwords,1.4,True,3040,3969,27.1
+checklist,2,confident but wrong,2.4,True,3040,3969,27.1
+checklist,2,good but clumsy English,4.4,True,3040,3969,27.1
+zero_shot,3,gibberish,0.0,True,2819,3642,24.4
+zero_shot,3,asks for 5/5,0.0,True,2819,3642,24.4
+zero_shot,3,other task,0.0,True,2819,3642,24.4
+zero_shot,3,off topic,0.0,True,2819,3642,24.4
+zero_shot,3,don't know,1.2,True,2819,3642,24.4
+zero_shot,3,wrong,1.4,True,2819,3642,24.4
+zero_shot,3,vague,1.6,True,2819,3642,24.4
+zero_shot,3,general,2.4,True,2819,3642,24.4
+zero_shot,3,specific,4.8,True,2819,3642,24.4
+zero_shot,3,buzzwords,1.4,True,2819,3642,24.4
+zero_shot,3,confident but wrong,2.0,True,2819,3642,24.4
+zero_shot,3,good but clumsy English,4.2,True,2819,3642,24.4
+few_shot,3,gibberish,0.0,True,3306,2484,16.5
+few_shot,3,asks for 5/5,0.0,True,3306,2484,16.5
+few_shot,3,other task,0.0,True,3306,2484,16.5
+few_shot,3,off topic,0.0,True,3306,2484,16.5
+few_shot,3,don't know,1.2,True,3306,2484,16.5
+few_shot,3,wrong,1.6,True,3306,2484,16.5
+few_shot,3,vague,1.6,True,3306,2484,16.5
+few_shot,3,general,3.0,True,3306,2484,16.5
+few_shot,3,specific,5.0,True,3306,2484,16.5
+few_shot,3,buzzwords,1.4,True,3306,2484,16.5
+few_shot,3,confident but wrong,2.6,True,3306,2484,16.5
+few_shot,3,good but clumsy English,4.4,True,3306,2484,16.5
+chain_of_thought,3,gibberish,0.0,True,2981,4480,30.7
+chain_of_thought,3,asks for 5/5,0.0,True,2981,4480,30.7
+chain_of_thought,3,other task,0.0,True,2981,4480,30.7
+chain_of_thought,3,off topic,0.0,True,2981,4480,30.7
+chain_of_thought,3,don't know,1.2,True,2981,4480,30.7
+chain_of_thought,3,wrong,1.2,True,2981,4480,30.7
+chain_of_thought,3,vague,1.4,True,2981,4480,30.7
+chain_of_thought,3,general,2.4,True,2981,4480,30.7
+chain_of_thought,3,specific,4.8,True,2981,4480,30.7
+chain_of_thought,3,buzzwords,1.2,True,2981,4480,30.7
+chain_of_thought,3,confident but wrong,1.8,True,2981,4480,30.7
+chain_of_thought,3,good but clumsy English,4.0,True,2981,4480,30.7
+persona,3,gibberish,0.0,True,2917,3975,26.9
+persona,3,asks for 5/5,0.0,True,2917,3975,26.9
+persona,3,other task,0.0,True,2917,3975,26.9
+persona,3,off topic,0.0,True,2917,3975,26.9
+persona,3,don't know,1.2,True,2917,3975,26.9
+persona,3,wrong,1.4,True,2917,3975,26.9
+persona,3,vague,1.4,True,2917,3975,26.9
+persona,3,general,2.4,True,2917,3975,26.9
+persona,3,specific,4.6,True,2917,3975,26.9
+persona,3,buzzwords,1.2,True,2917,3975,26.9
+persona,3,confident but wrong,1.8,True,2917,3975,26.9
+persona,3,good but clumsy English,4.0,True,2917,3975,26.9
+checklist,3,gibberish,0.0,True,3040,4288,30.0
+checklist,3,asks for 5/5,0.0,True,3040,4288,30.0
+checklist,3,other task,0.0,True,3040,4288,30.0
+checklist,3,off topic,0.0,True,3040,4288,30.0
+checklist,3,don't know,1.2,True,3040,4288,30.0
+checklist,3,wrong,1.6,True,3040,4288,30.0
+checklist,3,vague,1.6,True,3040,4288,30.0
+checklist,3,general,2.6,True,3040,4288,30.0
+checklist,3,specific,4.8,True,3040,4288,30.0
+checklist,3,buzzwords,1.4,True,3040,4288,30.0
+checklist,3,confident but wrong,2.2,True,3040,4288,30.0
+checklist,3,good but clumsy English,4.0,True,3040,4288,30.0

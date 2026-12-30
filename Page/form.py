@@ -4,24 +4,38 @@ import pymupdf
 import streamlit as st
 from openai import OpenAIError
 
-from src.cv import PasswordProtectedError, extract_cv_text
-from src.llm_call import generate_questions
+from src.cv import MAX_CV_CHARS, PasswordProtectedError, extract_cv_text
+from src.llm_call import DIFFICULTIES, InvalidInputError, generate_questions
+from src.privacy import redact_contact_details, redact_name
 from src.validation import find_missing_fields
 
 
 text_col, image_col = st.columns([2, 1], vertical_alignment='center')
-text_col.title('Practice for your next interview!')
-text_col.caption('Add your CV and the job details to get tailored interview questions.')
+text_col.title('PrepWise')
+text_col.markdown('**Your AI interview coach for tailored questions and feedback.**')
+text_col.caption('Add your CV and the job details to start practising.')
 image_col.image('assets/hero.svg', alt='', width='stretch')
 
 with st.form(key='details_form'):
     company_col, role_col = st.columns(2)
-    company = company_col.text_input(label='Company name',placeholder='ABC Company')
-    job_title = role_col.text_input(label='Job title',placeholder='Senior Python Developer')
-    job_desc = st.text_area(label='Job description',width='stretch',height=150)
-    cv_file = st.file_uploader('Upload your CV',type=['pdf'])
+    company = company_col.text_input(label='Company name',placeholder='ABC Company',max_chars=100)
+    job_title = role_col.text_input(label='Job title',placeholder='Senior Python Developer',max_chars=100)
+    job_desc = st.text_area(label='Job description',width='stretch',height=150,max_chars=10_000)
+    difficulty = st.radio(
+        'Question difficulty',
+        DIFFICULTIES,
+        index=DIFFICULTIES.index('Medium'),
+        captions=['Core concepts', 'Matches the job', 'Trade-offs and edge cases'],
+        horizontal=True,
+    )
+    cv_file = st.file_uploader('Upload your CV',type=['pdf'],max_upload_size=5)
+    name = st.text_input(
+        'Your name (optional)',
+        max_chars=100,
+        help='Used only to remove your name from the CV text. It is not saved or sent.',
+    )
     st.caption(
-        'Your CV text, job details and answers are sent to OpenRouter and the '
+        'Disclaimer: Your CV text, job details and answers are sent to OpenRouter and the '
         'AI model provider to create your questions and feedback.'
     )
 
@@ -40,15 +54,19 @@ if submitted:
     else:
         try:
             with st.spinner('Preparing your questions...'):
+                cv_text = redact_contact_details(extract_cv_text(cv_file.getvalue()))
                 details = {
                     'company': company.strip(),
                     'job_title': job_title.strip(),
                     'job_desc': job_desc.strip(),
-                    'cv_text': extract_cv_text(cv_file.getvalue()),
+                    'cv_text': redact_name(cv_text, name),
                 }
-                if details['cv_text']:
+                if len(details['cv_text']) > MAX_CV_CHARS:
+                    st.error(f'Your CV is too long. The limit is {MAX_CV_CHARS:,} characters.')
+                elif details['cv_text']:
+                    questions = generate_questions(**details, difficulty=difficulty)
                     st.session_state['interview_details'] = details
-                    questions = generate_questions(**details)
+                    st.session_state['difficulty'] = difficulty
                     st.session_state['questions'] = questions
                     st.session_state['answers'] = [''] * len(questions)
                     st.session_state['current_question'] = 0
@@ -59,6 +77,12 @@ if submitted:
             st.error("We couldn't read that PDF. Please try another file.")
         except PasswordProtectedError:
             st.error('Your CV is password-protected. Please upload a copy without a password.')
+        except InvalidInputError as error:
+            st.error(
+                f'Please check your {" and ".join(error.fields)}. Use genuine details, and remove '
+                'any text that gives instructions to an AI.',
+                icon=':material/error:',
+            )
         except (OpenAIError, ValueError):
             logging.exception('Could not generate questions')
             st.error("We couldn't generate questions. Please try again.")

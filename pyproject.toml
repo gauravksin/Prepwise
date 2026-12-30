@@ -1,5 +1,5 @@
 [project]
-name = "interview-project"
+name = "prepwise"
 version = "0.1.0"
 description = "AI interview coach that asks tailored questions and gives feedback on your answers"
 readme = "README.md"
